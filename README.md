@@ -14,15 +14,34 @@ I’m an aspiring security engineer and AI developer based in Dhaka, Bangladesh.
 
 [Full competition record →](https://www.hridoy.xyz/about#record)
 
-## CTF & cybersecurity
+## Achievements
 
-| Competition | Team | Result |
+### Project showcases
+
+| Event | Project | Result |
 | --- | --- | --- |
-| **NahamCon CTF 2026** | D34DH0S7 | **12th of 309 teams worldwide** · 51/60 challenges · 19,100 points |
-| **BCS CTF 2026** | R00TG4NG | **15th worldwide** · 10th in the Bangladesh Student Category · 39/41 team challenges |
-| **National Cyber Drill 2026** | R00TG4NG | **8th place** in the preliminary round |
+| CSAD 2026 Project Showcasing Competition · DIU | [Darktrace3](https://www.hridoy.xyz/work/darktrace3) | **Champion** |
+| IEEE ICADHI 2026 Project Showcase | [Niro](https://www.hridoy.xyz/work/niro) | **1st Runner-up** |
+| 5th Data Science Summit · DIU | [Niro](https://www.hridoy.xyz/work/niro) | **Finalist** |
+| RoboFusion 1.0 Project Showcasing | BD Krishibid | **Finalist** |
 
-At BCS CTF, I personally solved **22/41 challenges**, scored **3,742 points**, and ranked **#31**. [View certificate](https://www.hridoy.xyz/assets/2026/certificate-bcs.webp)
+### Hackathons & AI competitions
+
+| Event | Project | Result |
+| --- | --- | --- |
+| AI Innovation Hackathon 2026 · DIU | [Autopilot](https://www.hridoy.xyz/work/autopilot) | **Finalist** |
+| AI Project Competition 2026 · DIU | [AI Mentor](https://www.hridoy.xyz/work/ai-mentor) | **Finalist** |
+| BUP CSE Fest 2026 Hackathon | [Jalani Control Tower](https://www.hridoy.xyz/work/jalani-control-tower) | **Top 10 · Final round** |
+
+### CTF & cyber drills
+
+| Event | Team | Result |
+| --- | --- | --- |
+| NahamCon CTF 2026 | D34DH0S7 | **12th of 309 teams worldwide** · 51/60 solved · 19,100 points |
+| BCS CTF 2026 | R00TG4NG | **15th worldwide** · 10th in the Bangladesh Student Category · 39/41 team solves |
+| National Cyber Drill 2026 | R00TG4NG | **8th place** in the preliminary round |
+
+At BCS CTF, I personally solved **22/41 challenges**, scored **3,742 points**, and ranked **#31**. [View certificate](https://www.hridoy.xyz/assets/2026/certificate-bcs.webp) · [Full competition record](https://www.hridoy.xyz/about#record)
 
 ## Selected work
 
