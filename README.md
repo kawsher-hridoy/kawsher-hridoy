@@ -14,6 +14,16 @@ I’m an aspiring security engineer and AI developer based in Dhaka, Bangladesh.
 
 [Full competition record →](https://www.hridoy.xyz/about#record)
 
+## CTF & cybersecurity
+
+| Competition | Team | Result |
+| --- | --- | --- |
+| **NahamCon CTF 2026** | D34DH0S7 | **12th of 309 teams worldwide** · 51/60 challenges · 19,100 points |
+| **BCS CTF 2026** | R00TG4NG | **15th worldwide** · 10th in the Bangladesh Student Category · 39/41 team challenges |
+| **National Cyber Drill 2026** | R00TG4NG | **8th place** in the preliminary round |
+
+At BCS CTF, I personally solved **22/41 challenges**, scored **3,742 points**, and ranked **#31**. [View certificate](https://www.hridoy.xyz/assets/2026/certificate-bcs.webp)
+
 ## Selected work
 
 ### [Darktrace3](https://www.hridoy.xyz/work/darktrace3)
